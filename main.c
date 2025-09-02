@@ -185,11 +185,6 @@ if (rannuel>=30000 && scredit>=700 && dpret<=10){
      printf("plan epargne non encore disponible ");
      }*/
 
-    int i,n;
-
-    for (i=0;i<10;i++) {
-        printf("saisir un nbr n :");
-        scanf("%d",&n);
 
     }
 return 0;
